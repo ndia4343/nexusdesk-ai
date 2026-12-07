@@ -158,3 +158,12 @@ Configure these variables in a `.env` file in the root directory. Values shown b
 | `NEXT_PUBLIC_API_URL` | Frontend client target URL for the backend | `http://localhost:7860` |
 
 If no API keys are provided, the backend automatically operates in deterministic grounded mode using in-memory vector search and DuckDB SQL.
+
+---
+
+## Custom Deployment by Zavian Labs
+
+Want a private workspace custom-built around your internal PDFs, SOPs, CRM, or live booking API?
+
+* **Agency:** Zavian Labs — https://zavianlabs.com
+* **Inquiries & Walkthroughs:** contact@zavianlabs.com
